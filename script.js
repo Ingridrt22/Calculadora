@@ -2,6 +2,7 @@ const pantalla = document.querySelector('.pantalla');
 const botons = document.querySelectorAll('.boto');
 
 botons.forEach(boton => {
+    
     boton.addEventListener('click', () => {
 
         const botoApretat = boton.textContent;
