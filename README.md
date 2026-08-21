@@ -2,7 +2,7 @@
 
 A clean, responsive, and vibrant web-based calculator built using pure HTML5, CSS3, and modern JavaScript (ES6+).
 
-![Calculator Preview](calculadora.png) <!-- Replace with a screenshot of your app if desired -->
+![Calculator Preview](calculadora.png) 
 
 ## 🌟 Features
 
